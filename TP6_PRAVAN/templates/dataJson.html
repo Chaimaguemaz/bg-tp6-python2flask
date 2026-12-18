@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Ici on precise l'encodage avec la balise meta (vu dans le slide 130) -->
+    <meta charset="UTF-8">
+    <!-- Ici on met le titre de la page (vu dans le slide 130) -->
+    <title>Data JSON</title>
+    <!-- Ici on lie le fichier CSS place dans le dossier static (vu dans le slide 21 et le slide 115) -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<!-- Ici on ouvre l'element body qui contient le contenu de la page (vu dans le slide 43) -->
+<body>
+    <!-- Ici on utilise un conteneur div pour regrouper les elements (vu dans le slide 123) -->
+    <div class="conteneur">
+        <!-- Ici on met un paragraphe (vu dans le slide 62) -->
+        <p>
+            <!-- Ici on affiche le JSON recu de Flask avec les doubles accolades Jinja (vu dans le slide 128) -->
+            {{ monJson }}
+        </p>
+        <!-- Ici on met un lien Retour vers la route / (vu dans le slide 89) -->
+        <a class="btn bleu" href="/">Retour</a>
+    </div>
+</body>
+</html>

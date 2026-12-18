@@ -1,0 +1,97 @@
+
+body {                                         /* slide 24 */
+    font-family: Arial, Helvetica, sans-serif; /* slide 41 */
+    font-size: 14px;                           /* slide 43 */
+    background-color: white;                   /* slide 34 */
+    margin: 20px;                              /* slide 54 */
+}
+
+.conteneur {                                   /* slides 27, 28 */
+    width: 700px;                              /* slide 56 */
+    margin: 0 auto;                            /* slide 58 */
+    border: 1px solid #dddddd;                 /* slide 48 */
+}
+
+.cadre {                                       /* slides 27, 28 */
+    border: 3px solid black;                   /* slide 48 */
+    padding: 20px;                             /* slide 53 */
+    width: 500px;                              /* slide 56 */
+}
+
+#tableau {                                     /* slides 25, 26 */
+    width: 100%;                               /* slide 56 */
+    border-collapse: collapse;                 /* slide 49 */
+}
+
+th {                                           /* slide 24 */
+    background-color: #0080c0;                 /* slide 34 */
+    color: white;                              /* slide 33 */
+    padding: 10px;                             /* slide 53 */
+    border-right: 1px solid white;             /* slide 48 */
+}
+
+td {                                           /* slide 24 */
+    padding: 10px;                             /* slide 53 */
+    border-bottom: 1px solid #dddddd;          /* slide 48 */
+}
+
+td.centre {                                    /* slides 24, 27 */
+    text-align: center;                        /* slide 44 */
+}
+
+.resume {                                      /* slides 27, 28 */
+    display: flex;                             /* slide 93 */
+    justify-content: space-between;            /* slides 94, 95 */
+    background-color: #eeeeee;                 /* slide 34 */
+    padding: 10px;                             /* slide 53 */
+    border-bottom: 1px solid #dddddd;          /* slide 48 */
+    color: #444444;                            /* slide 33 */
+}
+
+.boutons {                                     /* slides 27, 28 */
+    text-align: right;                         /* slide 44 */
+    padding: 15px 10px;                         /* slide 53 */
+}
+
+.btn {                                         /* slides 27, 28 */
+    display: inline-block;                     /* slides 62, 63 */
+    padding: 6px 10px;                         /* slide 53 */
+    border: none;                              /* slide 48 */
+    color: white;                              /* slide 33 */
+    font-weight: bold;                         /* slide 39 */
+    font-size: 12px;                           /* slide 43 */
+    text-decoration: none;                     /* slide 38 */
+}
+
+.jaune {                                       /* slides 27, 28, 34 */
+    background-color: #c09000;
+}
+
+.rouge {                                       /* slides 27, 28, 34 */
+    background-color: red;
+}
+
+.vert {                                        /* slides 27, 28, 34 */
+    background-color: #00b000;
+}
+
+.bleu {                                        /* slides 27, 28 */
+    background-color: #0070c0;                 /* slide 34 */
+    font-size: 16px;                           /* slide 43 */
+    padding: 8px 25px;                         /* slide 53 */
+    margin-right: 5px;                         /* slide 54 */
+}
+
+label {                                        /* slide 24 */
+    display: inline-block;                     /* slides 62, 63 */
+    width: 70px;                               /* slide 56 */
+}
+
+input {                                        /* slide 24 */
+    padding: 5px;                              /* slide 53 */
+    width: 300px;                              /* slide 56 */
+}
+
+pre {                                          /* slide 24 */
+    font-family: "Times New Roman", serif;     /* slide 41 */
+}

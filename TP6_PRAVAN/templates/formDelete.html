@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Ici on precise l'encodage avec la balise meta (vu dans le slide 130) -->
+    <meta charset="UTF-8">
+    <!-- Ici on met le titre de la page (vu dans le slide 130) -->
+    <title>Supprimer une personne</title>
+    <!-- Ici on lie le fichier CSS place dans le dossier static (vu dans le slide 21 et le slide 115) -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<!-- Ici on ouvre l'element body qui contient le contenu de la page (vu dans le slide 43) -->
+<body>
+    <!-- Ici on utilise un conteneur div pour regrouper les elements (vu dans le slide 123) -->
+    <div class="conteneur">
+        <!-- Ici on met un titre de premier niveau (vu dans le slide 52) -->
+        <h1>Supprimer une personne</h1>
+        <!-- Ici on ouvre le formulaire : action = route cible, method = POST (vu dans le slide 121, 122 et 131) -->
+        <form action="/deletePerson" method="POST">
+            <!-- Ici on utilise un conteneur div pour un champ (vu dans le slide 123) -->
+            <div class="champ">
+                <!-- Ici on met le texte du champ ID (vu dans le slide 120) -->
+                ID:
+                <!-- Ici on met le champ de saisie, avec name="id" comme demande dans le TP (vu dans le slide 120 et le slide 132) -->
+                <input type="number" name="id" required>
+            </div>
+            <!-- Ici on met le bouton qui envoie le formulaire vers /deletePerson (vu dans le slide 121) -->
+            <button class="btn bleu" type="submit">Supprimer</button>
+            <!-- Ici on met un lien Annuler qui retourne a la route / (vu dans le slide 89) -->
+            <a class="btn bleu" href="/">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>
